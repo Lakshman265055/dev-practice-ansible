@@ -1,0 +1,5 @@
+- name: using ping module
+  hosts: local
+  tasks:
+  - name: ping the server
+    ansible.builtin.ping:
